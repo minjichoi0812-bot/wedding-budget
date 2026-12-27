@@ -143,6 +143,15 @@ ul.notes { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 
           </div>
           <span class="muted">여유 자금 중, 나머지는 예금</span>
         </div>
+        <div class="ctl"><span>주식 연 수익률</span>
+          <div class="seg" id="rseg">
+            <button type="button" data-r="0.07">7%</button>
+            <button type="button" data-r="0.1">10%</button>
+            <button type="button" data-r="0.15">15%</button>
+          </div>
+          <input id="aStock" type="number" step="0.5" aria-label="주식 연 수익률 직접 입력" style="font:inherit;font-size:16px;width:76px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)">
+          <span class="muted">%</span>
+        </div>
       </div>
     </div>
     <details class="tier sub" id="subd">
@@ -164,7 +173,6 @@ ul.notes { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 
             <label for="aWY">결혼비용 지출 연도<input id="aWY" type="number" step="1" min="2027" max="2036"></label>
             <label for="aCC">육아비 (월 만 원, 출생 연도 기준)<input id="aCC" type="number" step="10" min="0"></label>
             <label for="aLL">육아휴직 해 아내 실수령 감소 (만 원)<input id="aLL" type="number" step="500" min="0"></label>
-            <label for="aStock">주식 연 수익률 (%)<input id="aStock" type="number" step="0.5"></label>
             <label for="aDep">예금 금리 (%, 세전)<input id="aDep" type="number" step="0.25"></label>
             <label for="aRate">주담대 금리 (%)<input id="aRate" type="number" step="0.25"></label>
             <label for="aJRate">전세대출 금리 (%)<input id="aJRate" type="number" step="0.25"></label>
@@ -536,6 +544,7 @@ if (typeof module !== 'undefined') module.exports = { simulate, breakEven, netIn
   function render() {
     document.querySelectorAll('#gseg button').forEach(b => b.setAttribute('aria-pressed', Math.abs(+b.dataset.g - state.g) < 1e-9 ? 'true' : 'false'));
     document.querySelectorAll('#shseg button').forEach(b => b.setAttribute('aria-pressed', Math.abs(+b.dataset.sh - state.sh) < 1e-9 ? 'true' : 'false'));
+    document.querySelectorAll('#rseg button').forEach(b => b.setAttribute('aria-pressed', Math.abs(+b.dataset.r - state.a.stockR) < 1e-9 ? 'true' : 'false'));
     document.querySelectorAll('#cseg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.c === state.cy ? 'true' : 'false'));
     document.querySelectorAll('#dtabs button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.s === state.s ? 'true' : 'false'));
     $('gslider').value = (state.g * 100).toFixed(1); $('glabel').textContent = pct(state.g);
@@ -564,12 +573,13 @@ if (typeof module !== 'undefined') module.exports = { simulate, breakEven, netIn
     $('nChild').textContent = state.cy ? `${2026 + state.cy}년 출생, 육아비 월 ${A.childCost.toLocaleString()}만 원부터(물가 반영), 그해 아내 육아휴직으로 실수령 ${A.leaveLoss.toLocaleString()}만 원 감소.` : '현재 "자녀 없음" 선택. Main 가정에서 출생 연도를 고르면 반영됩니다.';
     save();
     $('nCash').textContent = e1(A.cash); $('nWed').textContent = `${A.wYear}년 ${A.wedding.toLocaleString()}만 원`;
-    $('subSummary').textContent = `현금 ${e1(A.cash)} · 결혼 ${A.wYear}년 ${A.wedding.toLocaleString()}만 · 연봉 남편 ${e1(A.hG1)}→${e1(A.hG2)} · 아내 ${e1(A.wG1)}→${e1(A.wG2)} · 주식 ${+(A.stockR * 100).toFixed(2)}% · 예금 ${+(A.depR * 100).toFixed(2)}% · 육아비 월 ${A.childCost}만 · 주담대 ${+(A.rate * 100).toFixed(2)}% · 전세대출 ${+(A.jRate * 100).toFixed(2)}% · 반전세 ${e1(A.bjDeposit)}/월 ${A.bjRent}만`;
+    $('subSummary').textContent = `현금 ${e1(A.cash)} · 결혼 ${A.wYear}년 ${A.wedding.toLocaleString()}만 · 연봉 남편 ${e1(A.hG1)}→${e1(A.hG2)} · 아내 ${e1(A.wG1)}→${e1(A.wG2)} · 예금 ${+(A.depR * 100).toFixed(2)}% · 육아비 월 ${A.childCost}만 · 주담대 ${+(A.rate * 100).toFixed(2)}% · 전세대출 ${+(A.jRate * 100).toFixed(2)}% · 반전세 ${e1(A.bjDeposit)}/월 ${A.bjRent}만`;
   }
 
   document.querySelectorAll('#gseg button').forEach(b => b.addEventListener('click', () => { state.g = +b.dataset.g; render(); }));
   $('gslider').addEventListener('input', e => { state.g = +e.target.value / 100; render(); });
   document.querySelectorAll('#shseg button').forEach(b => b.addEventListener('click', () => { state.sh = +b.dataset.sh; render(); }));
+  document.querySelectorAll('#rseg button').forEach(b => b.addEventListener('click', () => { touched = true; state.a.stockR = +b.dataset.r; syncInputs(); render(); }));
   document.querySelectorAll('#cseg button').forEach(b => b.addEventListener('click', () => { state.cy = +b.dataset.c; render(); }));
   document.querySelectorAll('#dtabs button').forEach(b => b.addEventListener('click', () => { state.s = +b.dataset.s; render(); }));
   const bind = (id, key, f) => { const h = e => { const v = parseFloat(e.target.value); if (!isNaN(v)) { touched = true; state.a[key] = f(v); render(); } }; $(id).addEventListener('input', h); $(id).addEventListener('change', h); };
@@ -579,7 +589,7 @@ if (typeof module !== 'undefined') module.exports = { simulate, breakEven, netIn
   bind('aLiving', 'living', same); bind('aCC', 'childCost', same); bind('aLL', 'leaveLoss', same); bind('aWed', 'wedding', same); bind('aWY', 'wYear', v => Math.round(v)); bind('aStock', 'stockR', pctIn); bind('aDep', 'depR', pctIn); bind('aRate', 'rate', pctIn); bind('aJRate', 'jRate', pctIn);
   bind('aJeonse', 'jeonse', eokIn); bind('aJLoan', 'jeonseLoan', eokIn); bind('aJG', 'jeonseGrowth', pctIn);
   bind('aBD', 'bjDeposit', eokIn); bind('aBR', 'bjRent', same); bind('aBG', 'rentGrowth', pctIn);
-  $('resetBtn').addEventListener('click', () => { state.a = Object.assign({}, BASE); syncInputs(); render(); });
+  $('resetBtn').addEventListener('click', () => { state.a = Object.assign({}, BASE, { stockR: state.a.stockR }); syncInputs(); render(); });
   const local = state._local; delete state._local; applySaved(local);
   for (const sel of ['#gseg', '#cseg', '#shseg', '#dtabs', '#gslider', '#resetBtn']) { const el = document.querySelector(sel); el && el.addEventListener('click', () => { touched = true; }, true); }
   $('gslider').addEventListener('input', () => { touched = true; });
