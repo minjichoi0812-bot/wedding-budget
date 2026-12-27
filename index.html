@@ -10,21 +10,21 @@
 <style>
 :root{--bg:#fff;--paper:#fff;--ink:#272824;--ink2:#3e403b;--sub:#787b73;--faint:#a2a59d;--line:#dedfd9;--accent:#8c5e4c;--accent2:#c5a493;--sans:'Pretendard','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.65;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}button,input{font:inherit}button{cursor:pointer;border:0}a{color:inherit;text-decoration:none}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.page{max-width:1224px;margin:0 auto;padding:0 46px 78px}.topline{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #cbcec7;gap:12px}.wordmark{display:flex;align-items:center;gap:13px;color:var(--ink);font-family:Georgia,serif;letter-spacing:.06em;font-size:16px}.mark{font-size:25px;line-height:1;font-style:italic}.branddivider{height:19px;width:1px;background:#bebfb9}.brandko{font-size:11px;font-weight:600;letter-spacing:0;font-family:var(--sans);color:var(--sub)}.topright{display:flex;gap:22px;align-items:center}.action{border-bottom:1px solid #999e96;border-radius:0;background:none;font-size:12px;line-height:1.8;padding:0;color:var(--ink2)}.action:hover{color:var(--accent);border-color:var(--accent)}.intro{display:block;padding:43px 0 32px}.intro h1{margin:0;font-family:var(--sans);font-size:clamp(27px,3vw,38px);font-weight:650;letter-spacing:-.055em;line-height:1.25}.section-index{font-family:Georgia,serif;font-size:12px;letter-spacing:.09em;color:var(--accent);white-space:nowrap}.section-header{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 23px}.section-title{font-size:23px;letter-spacing:-.055em;line-height:1.35;font-weight:650;margin:0}.section-caption{font-size:12px;color:var(--sub);max-width:470px;line-height:1.75;text-align:right}
-.setup{background:#fff;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1.05fr 1fr 1fr 1fr;padding:24px 0 25px}.setup-control{padding:0 24px;border-right:1px solid var(--line);min-width:0}.setup-control:first-child{padding-left:26px}.setup-control:last-child{border-right:0}.setup-label{font-size:11px;letter-spacing:.025em;color:var(--sub);margin-bottom:11px;display:block}.unit{font-size:12px;font-weight:500;color:var(--sub);margin-left:4px}.adjust-line{display:flex;align-items:baseline;gap:7px}.adjust-line input{border:0;background:transparent;max-width:125px;min-width:60px;width:100%;padding:0;font-size:22px;font-weight:650;letter-spacing:-.05em;color:var(--ink);border-bottom:1px dashed #bac0b7;border-radius:0}.adjust-line input:focus{border-bottom-color:var(--accent)}.setup-hint{color:var(--faint);font-size:10px;line-height:1.5;margin-top:8px}.overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:25px;padding:22px 0 18px;border-bottom:1px solid #cbd0c7}.metric{padding:1px 30px 4px;border-right:1px solid var(--line)}.metric:first-child{padding-left:4px}.metric:last-child{border-right:0;padding-right:0}.metric-label{font-size:12px;color:var(--sub);font-weight:500}.metric-value{font-size:clamp(28px,3vw,40px);font-weight:570;letter-spacing:-.075em;line-height:1.35;margin:12px 0 8px}.metric-value .suffix{font-size:14px;letter-spacing:-.01em;font-weight:450;margin-left:6px}.metric-note{font-size:11px;color:#9c9f97}.metric.outcome .metric-value{color:var(--accent)}
+.setup{background:#fff;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1.15fr 1fr 1fr 1fr;padding:24px 0 25px}.sum-cell{display:flex;flex-direction:column;justify-content:flex-start;background:none;color:inherit;text-align:left;padding:0 20px;border-right:1px solid var(--line);min-width:0}.sum-cell:first-child{padding-left:4px}.sum-cell:last-child{border-right:0}.sum-value{display:block;font-size:24px;font-weight:650;letter-spacing:-.05em;line-height:1.35;white-space:nowrap}.sum-value .unit{letter-spacing:0}.sum-cell:hover .sum-value{color:var(--accent)}.setup-label{font-size:11px;letter-spacing:.025em;color:var(--sub);margin-bottom:11px;display:block}.unit{font-size:12px;font-weight:500;color:var(--sub);margin-left:4px}.setup-hint{display:block;color:var(--sub);font-size:11px;line-height:1.5;margin-top:8px}.overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:25px;padding:22px 0 18px;border-bottom:1px solid #cbd0c7}.metric{padding:1px 30px 4px;border-right:1px solid var(--line)}.metric:first-child{padding-left:4px}.metric:last-child{border-right:0;padding-right:0}.metric-label{font-size:12px;color:var(--sub);font-weight:500}.metric-value{font-size:clamp(28px,3vw,40px);font-weight:570;letter-spacing:-.075em;line-height:1.35;margin:12px 0 8px}.metric-value .suffix{font-size:14px;letter-spacing:-.01em;font-weight:450;margin-left:6px}.metric-note{font-size:11px;color:#9c9f97}.metric.outcome .metric-value{color:var(--accent)}
 .section{padding-top:78px}
 .plain-table{width:100%;border-collapse:collapse;table-layout:fixed}.plain-table thead th{font-size:12px;color:var(--sub);font-weight:550;text-align:left;padding:0 9px 14px;border-bottom:1px solid var(--ink)}.plain-table th:nth-child(2){width:24%}.plain-table th:nth-child(3){width:130px}.plain-table th:nth-child(4){width:150px;text-align:right}.plain-table tbody td{border-top:1px solid var(--line);padding:0 9px;height:52px;vertical-align:middle}.plain-table tbody tr:first-child td{border-top:0}.plain-table tr[hidden]{display:none}.plain-table tr.parent{cursor:pointer;-webkit-tap-highlight-color:transparent}.stars button{-webkit-tap-highlight-color:transparent}.plain-table td:first-child,.setup-hint{word-break:keep-all}.unit{white-space:nowrap}.plain-table tr.parent:hover .item{color:var(--accent)}
 .fold{display:flex;align-items:center;gap:12px;width:100%;padding:9px 0;background:none;color:inherit;text-align:left}.fold.leaf{padding-left:24px}.chev{flex:none;width:12px;height:12px;fill:none;stroke:var(--sub);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}.open .chev{transform:rotate(90deg);stroke:var(--accent)}.item{display:block;line-height:1.45}.detail{display:block;font-size:12px;font-weight:400;letter-spacing:0;color:var(--sub);line-height:1.5}
 .lv1 td{height:74px!important}.lv1 .item{font-size:18px;font-weight:650;letter-spacing:-.04em}.lv2 .item{font-size:14px;font-weight:600}.lv3 .item{font-size:13px;font-weight:450}.lv2 .fold{padding-left:24px}.lv2 .fold.leaf{padding-left:48px}.lv3 .fold.leaf{padding-left:72px}.lv3 td{background:#fafaf7;border-top-color:#ecece7!important}
 .share{display:flex;align-items:center;gap:12px;padding-right:28px}.pct{flex:none;width:58px;font-size:12px;color:var(--sub);text-align:right;white-space:nowrap}.minibar{height:3px;background:#ecece7;overflow:hidden;flex:1}.minibar i{display:block;height:100%;width:0;background:var(--accent2);transition:width .2s}.lv1 .minibar{height:5px}.lv1 .minibar i{background:var(--accent)}
 .stars{display:inline-flex;margin-left:-5px}.stars button{background:none;padding:6px 4px;line-height:0}.stars svg{width:19px;height:19px;fill:none;stroke:#b3b6ad;stroke-width:1.5;stroke-linejoin:round}.stars .on svg{fill:var(--accent);stroke:var(--accent)}.stars button:hover svg{stroke:var(--accent)}
-.plain-table .money{text-align:right}.sum{font-weight:650}.lv1 .sum{font-size:18px;letter-spacing:-.03em}.lv2 .sum{font-size:14px}.money input{width:92px;border:0;border-bottom:1px dashed #b4b8af;border-radius:0;background:transparent;color:var(--ink);text-align:right;padding:4px 0;font-size:14px;font-weight:600}.money input:focus,.nm:focus{border-bottom-color:var(--accent)}
-.nm{flex:1;min-width:0;max-width:260px;border:0;border-bottom:1px dashed #b4b8af;border-radius:0;background:transparent;color:var(--ink);padding:4px 0;font-size:14px;font-weight:500}.nm::placeholder{color:var(--faint);font-weight:400}.del{flex:none;background:none;padding:9px;margin:-4px 0;line-height:0}.del svg{width:12px;height:12px;fill:none;stroke:var(--sub);stroke-width:1.5;stroke-linecap:round}.del:hover svg{stroke:var(--accent)}.aside-head.side-head{display:flex;justify-content:space-between;font-size:13px;letter-spacing:0}.plain-table tr.add td{height:44px;background:none}.add button{background:none;color:var(--accent);font-size:13px;padding:9px 0}.add button:hover{text-decoration:underline;text-underline-offset:4px}.add.lv2 button{margin-left:48px}.add.lv3 button{margin-left:72px}
+.plain-table .money{text-align:right;white-space:nowrap}.u{display:inline-block;margin-left:3px;font-size:11px;font-weight:400;letter-spacing:0;color:var(--sub)}.sum{font-weight:650}.lv1 .sum{font-size:18px;letter-spacing:-.03em}.lv2 .sum{font-size:14px}.money input{width:76px;border:0;border-bottom:1px dashed #b4b8af;border-radius:0;background:transparent;color:var(--ink);text-align:right;padding:4px 0;font-size:14px;font-weight:600}.eok{display:inline-flex;gap:8px;justify-content:flex-end}.eok label{cursor:text}.money .eok input{width:34px}.money .eok label+label input{width:48px}.money input:focus,.nm:focus{border-bottom-color:var(--accent)}
+.nm{flex:1;min-width:0;max-width:260px;border:0;border-bottom:1px dashed #b4b8af;border-radius:0;background:transparent;color:var(--ink);padding:4px 0;font-size:14px;font-weight:500}.nm::placeholder{color:var(--faint);font-weight:400}.del{flex:none;background:none;padding:9px;margin:-4px 0;line-height:0}.del svg{width:12px;height:12px;fill:none;stroke:var(--sub);stroke-width:1.5;stroke-linecap:round}.del:hover svg{stroke:var(--accent)}.plain-table th small{font-size:11px;font-weight:400;color:var(--faint);margin-left:4px}.gift-control small{word-break:keep-all}.guest-top{margin-bottom:26px}.guest-top .gift-control{border-bottom:0;padding-top:0}.guest-top label{font-size:14px;font-weight:600}.guest-top small{font-weight:400}.guest-top input{font-size:20px}.tablefoot small{font-size:12px;font-weight:400;color:var(--sub);margin-left:8px}.aside-head.side-head{display:flex;justify-content:space-between;font-size:13px;letter-spacing:0}.plain-table tr.add td{height:44px;background:none}.add button{background:none;color:var(--accent);font-size:13px;padding:9px 0}.add button:hover{text-decoration:underline;text-underline-offset:4px}.add.lv2 button{margin-left:48px}.add.lv3 button{margin-left:72px}
 .tablefoot{border-top:1px solid var(--ink);display:flex;justify-content:space-between;align-items:center;padding:18px 8px 2px;margin-top:2px;font-weight:690}.tablefoot strong{font-size:19px;letter-spacing:-.05em}.aside-head{border-top:1px solid var(--ink);padding-top:16px;font-size:11px;letter-spacing:.09em;font-weight:700;color:var(--ink2);text-transform:uppercase}
 .panel{background:#fff;border-top:2px solid var(--ink);padding:28px 32px 29px}.gift-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}.gift-assumptions{display:grid;grid-template-columns:1fr;gap:3px}.gift-control{border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 115px 42px;align-items:center;gap:10px;padding:13px 0}.gift-control:last-child{border:0}.gift-control label{font-size:12px;line-height:1.5}.gift-control small{display:block;color:var(--sub);font-size:10px;margin-top:4px}.gift-control input{width:100%;border:0;background:transparent;border-bottom:1px dashed #c0c2ba;text-align:right;font-size:17px;letter-spacing:-.02em;font-weight:620;border-radius:0}.gift-control input:focus{border-color:var(--accent)}.gift-control .curr{font-size:11px;text-align:right;color:var(--sub)}.net-block{background:#fff;border:1px solid var(--line);padding:23px 27px;display:flex;flex-direction:column;justify-content:space-between;min-height:235px}.net-block .top{font-size:12px;color:#666b64}.net-block .big{font-size:clamp(30px,3vw,43px);letter-spacing:-.065em;font-weight:580;margin:7px 0}.net-block .subtitle{font-size:11px;color:#777b74;line-height:1.8}.net-rows{border-top:1px solid #c9cbc3;margin-top:17px;padding-top:12px}.net-rows div{display:flex;justify-content:space-between;font-size:12px;margin:8px 0}.net-rows b{font-weight:680}.footer{border-top:1px solid #c6c9c1;margin-top:85px;padding-top:19px;display:flex;justify-content:space-between;gap:20px;color:var(--sub);font-size:10px;letter-spacing:.01em}.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:1050px){.page{padding:0 27px 55px}.gift-grid{gap:20px}}
-@media(max-width:790px){.page{padding:0 20px 55px}.topline{height:65px}.intro{padding:34px 0 27px}.intro h1{font-size:29px}.section-header{display:block}.section-caption{text-align:left;margin-top:8px}.setup{grid-template-columns:1fr 1fr;padding:0}.setup-control{border-bottom:1px solid var(--line);padding:18px 20px!important}.setup-control:nth-child(even){border-right:0}.setup-control:nth-child(n+3){border-bottom:0}.overview{gap:0}.metric{padding:0 15px}.metric:first-child{padding-left:0}.metric-value{font-size:27px}.gift-grid{grid-template-columns:1fr}.section{padding-top:57px}.footer{display:block}.footer span{display:block;margin-bottom:8px}}
-@media(max-width:520px){.page{padding:0 16px 40px}.topright{gap:13px}.brandko,.branddivider{display:none}.intro{padding:29px 0 23px}.intro h1{font-size:27px}.setup-control{padding:16px 13px!important}.adjust-line input{font-size:20px}.overview{grid-template-columns:1fr 1fr;row-gap:20px}.metric{border-right:0}.metric:first-child{border-right:1px solid var(--line)}.metric:last-child{grid-column:1 / -1;border-top:1px solid var(--line);padding:15px 0 0}.metric-value{font-size:28px;margin:6px 0}.section-title{font-size:21px}.plain-table thead th{font-size:11px;padding-left:0;padding-right:0}.plain-table tbody td{padding:0}.plain-table th:nth-child(2){width:46px}.plain-table th:nth-child(3){width:88px;text-align:center}.plain-table th:nth-child(4){width:74px}.minibar{display:none}.share{padding:0}.pct{width:auto;font-size:11px;white-space:normal;line-height:1.3;text-align:left}.stars{margin:0 0 0 6px}.stars button{padding:8px 3px}.stars svg{width:18px;height:18px}.fold{gap:8px;padding-right:6px}.fold.leaf{padding-left:20px}.lv2 .fold{padding-left:10px}.lv2 .fold.leaf{padding-left:30px}.lv3 .fold.leaf{padding-left:40px}.lv1 .item,.lv1 .sum{font-size:16px}.lv2 .item{font-size:13px}.detail{font-size:11px}.money input{width:66px}.nm{font-size:13px}.del{padding:10px 6px}.add.lv2 button{margin-left:30px}.add.lv3 button{margin-left:40px}.panel{padding:20px 0}.gift-control{grid-template-columns:minmax(0,1fr) 80px 28px;gap:8px}}
-@media print{@page{size:A4;margin:14mm}body{background:#fff;font-size:10px}.page{padding:0;max-width:none}.topline{height:50px}.topright{display:none}.intro{padding:14px 0 16px}.intro h1{font-size:23px}.setup{padding:4px 0;grid-template-columns:repeat(4,1fr)}.setup-control{padding:7px 14px!important;border-bottom:0}.section{padding-top:25px;break-inside:avoid}.section-header{margin-bottom:13px}.section-title{font-size:17px}.section-caption{font-size:9px}.overview{padding:15px 0}.metric-value{font-size:24px}.plain-table tr[hidden]{display:table-row}.plain-table tr.add,.del{display:none}.plain-table tbody td,.lv1 td{height:auto!important;padding:1px 6px}.plain-table tbody tr{break-inside:avoid}.fold{padding-top:2px;padding-bottom:2px}.chev,.setup-hint{display:none}.fold.leaf,.lv2 .fold,.lv2 .fold.leaf{padding-left:14px}.lv3 .fold.leaf{padding-left:30px}.detail{font-size:8px;line-height:1.3}.item{line-height:1.3}.lv1 .item,.lv1 .sum{font-size:14px}.lv2 .item,.lv2 .sum,.money input{font-size:11px}.lv3 .item{font-size:10px}.stars button{padding:2px}.stars svg{width:12px;height:12px}.minibar i,.lv3 td,.stars svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}#allocation{break-inside:auto}.panel{padding:12px 15px}.footer{margin-top:10px;padding-top:8px}.action{display:none}input{outline:0!important;border:0!important;background:transparent!important;color:var(--ink)!important}section:not(#allocation){break-inside:avoid}}
+@media(max-width:790px){.page{padding:0 20px 55px}.topline{height:65px}.intro{padding:34px 0 27px}.intro h1{font-size:29px}.section-header{display:block}.section-caption{text-align:left;margin-top:8px}.setup{grid-template-columns:1fr 1fr;padding:0}.sum-cell{padding:16px 14px;border-bottom:1px solid var(--line)}.sum-cell:first-child{grid-column:1/-1;border-right:0;padding-left:0}.sum-cell:nth-child(even){padding-left:0}.sum-cell:nth-child(odd){border-right:0}.sum-cell:nth-child(n+4){border-bottom:0}.overview{gap:0}.metric{padding:0 15px}.metric:first-child{padding-left:0}.metric-value{font-size:27px}.gift-grid{grid-template-columns:1fr}.section{padding-top:57px}.footer{display:block}.footer span{display:block;margin-bottom:8px}}
+@media(max-width:520px){.page{padding:0 16px 40px}.topright{gap:13px}.brandko,.branddivider{display:none}.intro{padding:29px 0 23px}.intro h1{font-size:27px}.overview{grid-template-columns:1fr 1fr;row-gap:20px}.metric{border-right:0}.metric:first-child{border-right:1px solid var(--line)}.metric:last-child{grid-column:1 / -1;border-top:1px solid var(--line);padding:15px 0 0}.metric-value{font-size:28px;margin:6px 0}.section-title{font-size:21px}.plain-table thead th{font-size:11px;padding-left:0;padding-right:0}.plain-table tbody td{padding:0}.plain-table th:nth-child(2){width:46px}.plain-table th:nth-child(3){width:82px;text-align:center}.plain-table th:nth-child(4){width:94px}.minibar{display:none}.share{padding:0}.pct{width:auto;font-size:11px;white-space:normal;line-height:1.3;text-align:left}.stars{margin:0 0 0 6px}.stars button{padding:8px 3px}.stars svg{width:18px;height:18px}.fold{gap:8px;padding-right:6px}.fold.leaf{padding-left:20px}.lv2 .fold{padding-left:10px}.lv2 .fold.leaf{padding-left:30px}.lv3 .fold.leaf{padding-left:40px}.lv1 .item,.lv1 .sum{font-size:16px}.lv2 .item{font-size:13px}.detail{font-size:11px}.money input{width:58px}.u{font-size:10px;margin-left:2px}.eok .u{width:20px;text-align:left}.plain-table th small{display:block;margin:0;font-size:10px;line-height:1.3;white-space:nowrap;letter-spacing:-.04em}.plain-table thead th{vertical-align:top}.eok{flex-direction:column;align-items:flex-end;gap:2px;padding:6px 0}.money .eok input,.money .eok label+label input{width:58px;padding:6px 0}.nm{font-size:13px}.del{padding:10px 6px}.add.lv2 button{margin-left:30px}.add.lv3 button{margin-left:40px}.panel{padding:20px 0}.gift-control{grid-template-columns:minmax(0,1fr) 80px 28px;gap:8px}}
+@media print{@page{size:A4;margin:14mm}body{background:#fff;font-size:10px}.page{padding:0;max-width:none}.topline{height:50px}.topright{display:none}.intro{padding:14px 0 16px}.intro h1{font-size:23px}.setup{padding:4px 0;grid-template-columns:1fr 1.15fr 1fr 1fr 1fr}.sum-cell,.sum-cell:first-child{grid-column:auto;padding:7px 10px;border-bottom:0}.sum-value{font-size:15px}.section{padding-top:25px;break-inside:avoid}.section-header{margin-bottom:13px}.section-title{font-size:17px}.section-caption{font-size:9px}.overview{padding:15px 0}.metric-value{font-size:24px}.plain-table tr[hidden]{display:table-row}.plain-table tr.add,.del{display:none}.plain-table tbody td,.lv1 td{height:auto!important;padding:1px 6px}.plain-table tbody tr{break-inside:avoid}.fold{padding-top:2px;padding-bottom:2px}.chev{display:none}.fold.leaf,.lv2 .fold,.lv2 .fold.leaf{padding-left:14px}.lv3 .fold.leaf{padding-left:30px}.detail{font-size:8px;line-height:1.3}.item{line-height:1.3}.lv1 .item,.lv1 .sum{font-size:14px}.lv2 .item,.lv2 .sum,.money input{font-size:11px}.lv3 .item{font-size:10px}.stars button{padding:2px}.stars svg{width:12px;height:12px}.minibar i,.lv3 td,.stars svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}#allocation{break-inside:auto}.panel{padding:12px 15px}.footer{margin-top:10px;padding-top:8px}.action{display:none}input{outline:0!important;border:0!important;background:transparent!important;color:var(--ink)!important}section:not(#allocation){break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.minibar i,.chev{transition:none}}
 </style>
 </head>
@@ -33,16 +33,11 @@
 <header class="topline"><div class="wordmark"><span class="mark">w.</span><span>WEDDING FINANCE</span><span class="branddivider"></span><span class="brandko">결혼 준비 예산표</span></div><div class="topright"><button class="action" id="reset" type="button">초기화</button><button class="action" id="print" type="button">PDF 저장</button></div></header>
 <main>
 <section class="intro"><h1>결혼 준비 예산</h1></section>
-<section aria-labelledby="controls-title"><h2 id="controls-title" class="visually-hidden">예산 기본 설정</h2><div class="setup">
-<div class="setup-control"><label class="setup-label" for="ctl-guests">하객 수</label><div class="adjust-line"><input id="ctl-guests" type="number" min="0" max="1000" step="10" value="200"><span class="unit">명</span></div><div class="setup-hint">보증인원 가정 · 식대도 같이 조정</div></div>
-<div class="setup-control"><label class="setup-label" for="ctl-venue">웨딩홀</label><div class="adjust-line"><input id="ctl-venue" type="number" min="0" max="30000" step="50" value="4500" aria-label="웨딩홀 예산 만원"><span class="unit">만원</span></div><div class="setup-hint">대관·식대·꽃·연출 · 세부에 비율대로 반영</div></div>
-<div class="setup-control"><label class="setup-label" for="ctl-travel">신혼여행</label><div class="adjust-line"><input id="ctl-travel" type="number" min="0" max="30000" step="50" value="600"><span class="unit">만원</span></div><div class="setup-hint">두 사람 합산 · 세부에 비율대로 반영</div></div>
-<div class="setup-control"><label class="setup-label" for="ctl-home">혼수</label><div class="adjust-line"><input id="ctl-home" type="number" min="0" max="30000" step="50" value="1000"><span class="unit">만원</span></div><div class="setup-hint">신규 구매만 · 세부에 비율대로 반영</div></div>
-</div></section>
+<section aria-label="예산 요약"><div class="setup"><button class="sum-cell" type="button" data-go="guests"><span class="setup-label">하객 수 예상</span><span class="sum-value"><span id="sum-guests">200</span><span class="unit">명</span></span><span class="setup-hint" id="hint-guests">총 250명 중 불참 20%</span></button><button class="sum-cell" type="button" data-go="house"><span class="setup-label">신혼집</span><span class="sum-value"><span id="sum-house">3억 630</span><span class="unit">만원</span></span><span class="setup-hint" id="hint-house">보증금 3억원 포함</span></button><button class="sum-cell" type="button" data-go="wedding"><span class="setup-label">결혼식</span><span class="sum-value"><span id="sum-wedding">5,800</span><span class="unit">만원</span></span><span class="setup-hint" id="hint-wedding">웨딩홀 4,500만원 · 스드메 350만원</span></button><button class="sum-cell" type="button" data-go="trip"><span class="setup-label">신혼여행</span><span class="sum-value"><span id="sum-trip">600</span><span class="unit">만원</span></span><span class="setup-hint">두 사람 합산</span></button><button class="sum-cell" type="button" data-go="goods"><span class="setup-label">혼수</span><span class="sum-value"><span id="sum-goods">1,200</span><span class="unit">만원</span></span><span class="setup-hint">가전 · 가구 · 기타</span></button></div></section>
 <section class="overview" aria-label="예산 핵심 수치"><div class="metric"><div class="metric-label">총 결혼준비 예산</div><div class="metric-value"><span id="k-total">7,400</span><span class="suffix">만원</span></div><div class="metric-note" id="n-total">예물·예단 미포함</div></div><div class="metric"><div class="metric-label">활용 가능한 축의금 예상</div><div class="metric-value"><span id="k-gift">3,500</span><span class="suffix">만원</span></div><div class="metric-note">부모님 별도 정산액 차감</div></div><div class="metric outcome"><div class="metric-label">예상 순현금 부담</div><div class="metric-value"><span id="k-net">3,900</span><span class="suffix">만원</span></div><div class="metric-note" id="n-net">총예산 − 활용 가능한 축의금</div></div></section>
-<section class="section" id="allocation"><div class="section-header"><div><span class="section-index">01 / ALLOCATION</span><h2 class="section-title">항목별 예산</h2></div></div><table class="plain-table" aria-label="항목별 계획예산"><thead><tr><th scope="col">항목</th><th scope="col">비중</th><th scope="col">중요도</th><th scope="col">예산 (만원)</th></tr></thead><tbody id="budget-rows"></tbody></table><div class="tablefoot"><span>총계</span><strong id="ledger-total">7,400만원</strong></div></section>
-<section class="section" id="guests"><div class="section-header"><div><span class="section-index">02 / GUESTS</span><h2 class="section-title">하객 수</h2></div></div><div class="panel"><div class="gift-grid" id="host-grid"></div><div class="tablefoot"><span>총계</span><strong id="guest-total">200명</strong></div></div></section>
-<section class="section" id="gifts"><div class="section-header"><div><span class="section-index">03 / CASH FLOW</span><h2 class="section-title">축의금 시뮬레이션</h2></div><div class="section-caption">수령 예상액 · 부모님 정산액 · 최종 부담액</div></div><div class="panel"><div class="gift-grid"><div><div class="aside-head">ASSUMPTIONS / 만원 단위</div><div class="gift-assumptions"><div class="gift-control"><label for="g-avg">참석자 1인당 환산 축의금<small>하객 중 가족·부부 동반도 포함한 환산액</small></label><input id="g-avg" type="number" min="0" max="100" step="0.5" value="15"><span class="curr">만원</span></div><div class="gift-control"><label for="g-absent">불참자 축의금<small>행사장에 오지 않는 지인·친척 포함</small></label><input id="g-absent" type="number" min="0" max="30000" step="50" value="500"><span class="curr">만원</span></div><div class="gift-control"><label for="g-parent">부모님 별도 정산액<small>총 축의금 중 부부가 사용하지 않는 금액</small><small id="parent-hint"></small></label><input id="g-parent" type="number" min="0" max="30000" step="50" value="0"><span class="curr">만원</span></div></div></div><div class="net-block"><div><div class="top">우리 부담액 / 추정</div><div class="big"><span id="net-big">3,900</span> 만원</div><div class="subtitle">수령액이 실제로 들어오기 전, 계약금과 잔금에 필요한 현금은 별도로 확보해야 합니다.</div></div><div class="net-rows"><div><span>전체 수령 예상</span><b id="gift-received">3,500만원</b></div><div><span>우리 예산에 활용</span><b id="gift-usable">3,500만원</b></div><div><span>웨딩홀 비용 충당률</span><b id="gift-cover">78%</b></div></div></div></div></div></section>
+<section class="section" id="allocation"><div class="section-header"><div><span class="section-index">01 / ALLOCATION</span><h2 class="section-title">항목별 예산</h2></div></div><table class="plain-table" aria-label="항목별 계획예산"><thead><tr><th scope="col">항목</th><th scope="col">비중 <small id="share-note">보증금 제외</small></th><th scope="col">중요도</th><th scope="col">예산</th></tr></thead><tbody id="budget-rows"></tbody></table><div class="tablefoot"><span>총계</span><strong id="ledger-total">7,400만원</strong></div></section>
+<section class="section" id="guests"><div class="section-header"><div><span class="section-index">02 / GUESTS</span><h2 class="section-title">하객 수</h2></div></div><div class="panel"><div class="gift-grid guest-top"><div class="gift-control"><label for="g-total">총 하객 수<small>초대하는 사람 전체</small></label><input id="g-total" type="number" inputmode="numeric" min="0" max="1000" step="10" value="250"><span class="curr">명</span></div><div class="gift-control"><label for="g-rate">예상 불참률<small>초대했지만 못 오는 비율</small></label><input id="g-rate" type="number" inputmode="numeric" min="0" max="100" step="5" value="20"><span class="curr">%</span></div></div><div class="gift-grid" id="host-grid"></div><div class="tablefoot"><span>예상 참석 <small id="guest-gone">불참 50명 제외</small></span><strong id="guest-total">200명</strong></div></div></section>
+<section class="section" id="gifts"><div class="section-header"><div><span class="section-index">03 / CASH FLOW</span><h2 class="section-title">축의금 시뮬레이션</h2></div><div class="section-caption">수령 예상액 · 부모님 정산액 · 최종 부담액</div></div><div class="panel"><div class="gift-grid"><div><div class="aside-head">ASSUMPTIONS / 만원 단위</div><div class="gift-assumptions"><div class="gift-control"><label for="g-avg">참석자 1인당 환산 축의금<small>하객 중 가족·부부 동반도 포함한 환산액</small></label><input id="g-avg" type="number" min="0" max="100" step="0.5" value="15"><span class="curr">만원</span></div><div class="gift-control"><label for="g-absent">불참자 1인당 축의금<small id="absent-hint"></small></label><input id="g-absent" type="number" min="0" max="100" step="0.5" value="10"><span class="curr">만원</span></div><div class="gift-control"><label for="g-parent">부모님 별도 정산액<small>총 축의금 중 부부가 사용하지 않는 금액</small><small id="parent-hint"></small></label><input id="g-parent" type="number" min="0" max="30000" step="50" value="0"><span class="curr">만원</span></div></div></div><div class="net-block"><div><div class="top">우리 부담액 / 추정</div><div class="big"><span id="net-big">3,900만원</span></div><div class="subtitle">수령액이 실제로 들어오기 전, 계약금과 잔금에 필요한 현금은 별도로 확보해야 합니다.</div></div><div class="net-rows"><div><span>전체 수령 예상</span><b id="gift-received">3,500만원</b></div><div><span>우리 예산에 활용</span><b id="gift-usable">3,500만원</b></div><div><span>웨딩홀 비용 충당률</span><b id="gift-cover">78%</b></div></div></div></div></div></section>
 </main><footer class="footer"><span>WEDDING FINANCE / PERSONAL PLANNING SHEET</span><span>단위: 만원 · 입력은 이 기기의 브라우저에만 저장 · 2026.11</span></footer>
 <noscript><p>예산 계산 기능을 사용하려면 브라우저의 JavaScript를 활성화해 주세요.</p></noscript>
 </div>
@@ -51,7 +46,7 @@
 /* 예산 구조: 파트 > 중분류 > 세부항목. amt = 기본 금액(만원, 직접 입력하는 항목), s = 기본 중요도 별 개수 */
 const TREE=[
 {id:'house',s:3,name:'신혼집',desc:'보증금 · 계약 · 입주 비용',kids:[
-  {id:'deposit',s:3,name:'보증금',desc:'계약이 끝나면 돌려받는 돈',amt:30000,max:500000},
+  {id:'deposit',s:3,name:'보증금',desc:'계약이 끝나면 돌려받는 돈',amt:30000,max:500000,eok:true},
   {id:'house-contract',s:2,name:'계약 부대비용',desc:'집 계약할 때 드는 비용',kids:[
     {id:'rent',s:2,name:'첫 달 월세',desc:'',amt:200},
     {id:'broker',s:1,name:'중개보수',desc:'복비, 부가세 포함 상한 기준',amt:165},
@@ -96,7 +91,7 @@ const TREE=[
     {id:'tripfood',s:1,name:'식비·교통비',desc:'',amt:80},
     {id:'tour',s:1,name:'투어·액티비티',desc:'',amt:50}]},
   {id:'tripetc',s:1,name:'여행자보험·eSIM',desc:'',amt:20}]},
-{id:'goods',s:2,name:'혼수',desc:'가전 · 가구 · 생활용품',kids:[
+{id:'goods',s:2,name:'혼수',desc:'가전 · 가구 · 기타',kids:[
   {id:'appliance',s:2,name:'가전',desc:'',kids:[
     {id:'fridge',s:3,name:'냉장고',desc:'',amt:180},
     {id:'washer',s:3,name:'세탁기·건조기',desc:'',amt:200},
@@ -108,25 +103,26 @@ const TREE=[
     {id:'sofa',s:1,name:'소파',desc:'',amt:80},
     {id:'table',s:1,name:'식탁·의자',desc:'',amt:40},
     {id:'closet',s:2,name:'옷장·수납장',desc:'',amt:30}]},
-  {id:'living',s:1,name:'생활용품',desc:'',kids:[
-    {id:'bedding',s:2,name:'침구',desc:'',amt:40},
-    {id:'kitchen',s:1,name:'주방용품',desc:'',amt:40},
-    {id:'curtain',s:1,name:'커튼·조명',desc:'',amt:20}]}]}
+  {id:'living',s:1,name:'기타',desc:'침구, 주방용품, 커튼·조명 등 한 번에',amt:300}]}
 ];
 const KEY='wedding.finance.v3',PREV_KEY='wedding.finance.v2',OLD_KEY='wedding.finance.refined.v1',MAX=30000;
-const $=id=>document.getElementById(id),fmt=n=>Math.round(n).toLocaleString('ko-KR'),money=n=>fmt(n)+'만원';
+const $=id=>document.getElementById(id),fmt=n=>Math.round(n).toLocaleString('ko-KR'),EOK=10000;
+/* 1억 이상은 '3억 8,030만원'처럼 억을 나눠 보여준다 */
+const short=n=>{n=Math.round(n);const e=Math.floor(n/EOK),m=n%EOK;return e?`${e.toLocaleString('ko-KR')}억${m?' '+fmt(m):''}`:fmt(n)};
+const money=n=>short(n)+(Math.round(n)>=EOK&&Math.round(n)%EOK===0?'원':'만원');
+const big=(id,n)=>{$(id).textContent=short(n);$(id).nextElementSibling.textContent=money(n).slice(short(n).length)};
 const valid=(x,min=0,max=MAX)=>Math.min(max,Math.max(min,Number.isFinite(Number(x))?Number(x):0));
 const has=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 
-/* 누구 손님인지에 따른 하객 수 (명) */
+/* 누구 손님인지에 따른 총 하객 수 (초대 기준, 명). 참석 인원 = 총 하객 수 × (1 − 불참률) */
 const HOSTS=[
-{side:'신랑측',list:[{id:'y',name:'신랑',desc:'친구·직장 동료',n:40},{id:'yf',name:'신랑 아버지',desc:'아버지 지인·친척',n:35},{id:'ym',name:'신랑 어머니',desc:'어머니 지인·친척',n:25}]},
-{side:'신부측',list:[{id:'m',name:'신부',desc:'친구·직장 동료',n:40},{id:'mf',name:'신부 아버지',desc:'아버지 지인·친척',n:35},{id:'mm',name:'신부 어머니',desc:'어머니 지인·친척',n:25}]}
+{side:'신랑측',list:[{id:'y',name:'신랑',desc:'친구·직장 동료',n:50},{id:'yf',name:'신랑 아버지',desc:'아버지 지인·친척',n:45},{id:'ym',name:'신랑 어머니',desc:'어머니 지인·친척',n:30}]},
+{side:'신부측',list:[{id:'m',name:'신부',desc:'친구·직장 동료',n:50},{id:'mf',name:'신부 아버지',desc:'아버지 지인·친척',n:45},{id:'mm',name:'신부 어머니',desc:'어머니 지인·친척',n:30}]}
 ];
 const HOST=HOSTS.flatMap(g=>g.list),PARENTS=['yf','ym','mf','mm'],MAX_GUESTS=1000;
 const flat=list=>list.flatMap(n=>[n,...(n.kids?flat(n.kids):[])]);
 const BASE=flat(TREE),leavesOf=n=>n.kids?n.kids.flatMap(leavesOf):[n];
-const defaults=()=>({host:Object.fromEntries(HOST.map(h=>[h.id,h.n])),avg:15,absent:500,parent:0,custom:[],amt:Object.fromEntries(BASE.filter(n=>!n.kids).map(n=>[n.id,n.amt])),star:Object.fromEntries(BASE.map(n=>[n.id,n.s]))});
+const defaults=()=>({host:Object.fromEntries(HOST.map(h=>[h.id,h.n])),rate:20,avg:15,absentAvg:10,parent:0,custom:[],amt:Object.fromEntries(BASE.filter(n=>!n.kids).map(n=>[n.id,n.amt])),star:Object.fromEntries(BASE.map(n=>[n.id,n.s]))});
 let state=defaults(),nodes,byId,leaves;
 /* 기본 구조에 사용자가 추가한 항목(state.custom)을 붙인다 */
 function model(){
@@ -141,8 +137,8 @@ const open=new Set();
 
 const sum=id=>byId[id].leaves.reduce((s,n)=>s+state.amt[n.id],0);
 const total=()=>leaves.reduce((s,n)=>s+state.amt[n.id],0);
-const heads=ids=>ids.reduce((s,id)=>s+state.host[id],0),guests=()=>heads(HOST.map(h=>h.id));
-const received=()=>guests()*state.avg+state.absent;
+const heads=ids=>ids.reduce((s,id)=>s+state.host[id],0),invited=()=>heads(HOST.map(h=>h.id)),guests=()=>Math.round(invited()*(100-state.rate)/100),absent=()=>invited()-guests();
+const received=()=>Math.round(guests()*state.avg+absent()*state.absentAvg);
 const usable=()=>Math.max(0,received()-state.parent);
 
 /* 합계 target을 weights 비율대로 정수로 나눈다 (모두 0이면 fallback 비율) */
@@ -158,28 +154,39 @@ function split(target,weights,fallback){
 /* 합계를 바꾸면 세부 항목에 기존 비율대로 나눠 담는다 */
 function spread(id,target,base=state.amt){const list=byId[id].leaves,out=split(target,list.map(n=>base[n.id]),list.map(n=>n.amt||0));list.forEach((n,i)=>{state.amt[n.id]=out[i]})}
 function spreadGuests(target,base=state.host){const out=split(target,HOST.map(h=>base[h.id]),HOST.map(h=>h.n));HOST.forEach((h,i)=>{state.host[h.id]=out[i]})}
-/* 하객 수가 바뀌면 1인 식대는 그대로 두고 식대 총액만 맞춘다 */
+/* 참석 인원이 바뀌면 1인 식대는 그대로 두고 식대 총액만 맞춘다 */
 function fitMeal(before){state.amt.meal=Math.round(guests()*(before.guests?before.meal/before.guests:12))}
 
-function readGifts(r){for(const k of ['avg','absent','parent'])if(has(r,k))state[k]=valid(r[k],0,k==='avg'?100:MAX)}
+const LIMIT={avg:100,absentAvg:100,rate:100};
+function readGifts(r){for(const k of ['avg','absentAvg','parent','rate'])if(has(r,k))state[k]=valid(r[k],0,LIMIT[k]||MAX)}
+/* 불참률이 없던 이전 저장값: 하객 수를 참석 인원으로 보고 총 하객 수를 역산, 불참자 축의금 총액은 1인당으로 바꾼다 */
+function fromAttending(n,r){
+  const base={y:40,yf:35,ym:25,m:40,mf:35,mm:25},untouched=r.host&&HOST.every(h=>r.host[h.id]===base[h.id]);
+  if(untouched)HOST.forEach(h=>{state.host[h.id]=h.n});else spreadGuests(n/(1-state.rate/100));
+  if(has(r,'absent')&&absent())state.absentAvg=valid(Math.round(valid(r.absent)/absent()*100)/100,0,100);
+}
 function load(){
   try{
     const latest=JSON.parse(localStorage.getItem(KEY)||'null'),now=latest||JSON.parse(localStorage.getItem(PREV_KEY)||'null');
     if(now&&typeof now==='object'){
       readGifts(now);
-      if(now.host)for(const h of HOST){if(has(now.host,h.id))state.host[h.id]=Math.round(valid(now.host[h.id],0,MAX_GUESTS))}else if(now.guests===250)spreadGuests(250);
-      if(Array.isArray(now.custom)){state.custom=now.custom.filter(c=>c&&/^c\d+$/.test(c.id)&&BASE.some(n=>n.id===c.parent&&n.kids)).map(c=>({id:c.id,parent:c.parent,name:String(c.name||'').slice(0,30)}));model();for(const c of state.custom){state.amt[c.id]=0;state.star[c.id]=0}}
+      if(now.host)for(const h of HOST){if(has(now.host,h.id))state.host[h.id]=Math.round(valid(now.host[h.id],0,MAX_GUESTS))}
+      if(!has(now,'rate'))fromAttending(now.host?invited():now.guests===250?250:200,now);
+      if(Array.isArray(now.custom)){state.custom=now.custom.map(c=>c&&c.parent==='living'?{...c,parent:'goods'}:c).filter(c=>c&&/^c\d+$/.test(c.id)&&BASE.some(n=>n.id===c.parent&&n.kids)).map(c=>({id:c.id,parent:c.parent,name:String(c.name||'').slice(0,30)}));model();for(const c of state.custom){state.amt[c.id]=0;state.star[c.id]=0}}
       /* 직전 버전은 신혼집 금액과 별점이 비어 있었으므로, 0인 값은 새 기본값을 쓴다 */
       const keep=(id,v)=>latest||v>0||!byId.house.leaves.some(n=>n.id===id);
       if(now.amt)for(const n of leaves)if(has(now.amt,n.id)&&keep(n.id,now.amt[n.id]))state.amt[n.id]=valid(now.amt[n.id],0,n.max||MAX);
+      /* 예전 '생활용품' 세부 금액을 고쳐 뒀다면 그 합계를 '기타'로 옮긴다 */
+      if(now.amt&&!has(now.amt,'living')&&has(now.amt,'bedding')){const sum3=['bedding','kitchen','curtain'].reduce((a,k)=>a+valid(now.amt[k]),0);if(sum3!==100)state.amt.living=sum3}
       if(now.star)for(const n of nodes)if(has(now.star,n.id)&&(latest||now.star[n.id]>0))state.star[n.id]=Math.round(valid(now.star[n.id],0,3));
       return;
     }
     /* 이전 버전에서 입력해 둔 금액을 새 항목으로 옮긴다 */
     const old=JSON.parse(localStorage.getItem(OLD_KEY)||'null');
     if(old&&typeof old==='object'){
-      if(old.guests===250){spreadGuests(250);state.amt.meal=3000}
       readGifts(old);
+      if(old.guests===250)state.amt.meal=3000;
+      fromAttending(old.guests===250?250:200,old);
       const o=old.other&&typeof old.other==='object'?old.other:{};
       if(has(old,'venue'))spread('hall',valid(old.venue));
       if(has(old,'travel'))spread('trip',valid(old.travel));
@@ -192,32 +199,46 @@ function load(){
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
 
 const pct=(v,t)=>{if(!t||!v)return'0%';const p=v/t*100;return p<1?'1% 미만':Math.round(p)+'%'};
-const GIFT=[['g-avg','avg'],['g-absent','absent'],['g-parent','parent']];
-const QUICK=[['ctl-venue','hall'],['ctl-travel','trip'],['ctl-home','goods']];
+const GIFT=[['g-avg','avg'],['g-absent','absentAvg'],['g-parent','parent']];
 
+/* 금액 칸 채우기: 보증금은 억 / 만원 두 칸 */
+function showAmt(n){
+  const v=state.amt[n.id],f=x=>x.toLocaleString('ko-KR');
+  if(n.eok){n.row.inputs[0].value=f(Math.floor(v/EOK));n.row.inputs[1].value=f(v%EOK)}else n.row.inputs[0].value=f(v);
+}
+function readAmt(n){
+  const num=el=>Number(el.value.replace(/[^0-9.]/g,''))||0,[a,b]=n.row.inputs;
+  return valid(n.eok?Math.round(num(a)*EOK)+num(b):num(a),0,n.max||MAX);
+}
 function update(){
+  $('share-note').hidden=!state.amt.deposit;
   const t=total(),u=usable(),net=Math.max(0,t-u),deposit=state.amt.deposit,hall=sum('hall');
-  $('k-total').textContent=fmt(t);$('k-gift').textContent=fmt(u);$('k-net').textContent=fmt(net);$('ledger-total').textContent=money(t);
+  big('k-total',t);big('k-gift',u);big('k-net',net);$('ledger-total').textContent=money(t);
   $('n-total').textContent=[deposit?`보증금 제외 시 ${money(t-deposit)}`:'',state.custom.some(c=>/예물|예단|반지|밴드/.test(c.name))?'':'예물·예단 미포함'].filter(Boolean).join(' · ');
   $('n-net').textContent=deposit?`보증금 제외 시 ${money(Math.max(0,t-deposit-u))}`:'총예산 − 활용 가능한 축의금';
-  $('net-big').textContent=fmt(net);$('gift-received').textContent=money(received());$('gift-usable').textContent=money(u);$('gift-cover').textContent=hall?Math.round(u/hall*100)+'%':'—';
+  $('net-big').textContent=money(net);$('gift-received').textContent=money(received());$('gift-usable').textContent=money(u);$('gift-cover').textContent=hall?Math.round(u/hall*100)+'%':'—';
   GIFT.forEach(([id,key])=>{if(document.activeElement!==$(id))$(id).value=state[key]});
-  QUICK.forEach(([id,key])=>{if(document.activeElement!==$(id))$(id).value=sum(key)});
-  const g=guests();
-  if(document.activeElement!==$('ctl-guests'))$('ctl-guests').value=g;
-  $('guest-total').textContent=fmt(g)+'명';
+  /* 맨 위 요약 */
+  TREE.forEach(n=>big('sum-'+n.id,sum(n.id)));
+  $('hint-house').textContent=deposit?`보증금 ${money(deposit)} 포함`:'계약·입주 비용';
+  $('hint-wedding').textContent=`웨딩홀 ${money(hall)} · 스드메 ${money(sum('sdm'))}`;
+  const g=guests(),all=invited(),gone=absent(),mine=heads(PARENTS);
+  for(const [id,v] of [['g-total',all],['g-rate',state.rate]])if(document.activeElement!==$(id))$(id).value=v;
+  $('sum-guests').textContent=fmt(g);$('hint-guests').textContent=`총 ${fmt(all)}명 중 불참 ${state.rate}%`;
+  $('guest-total').textContent=fmt(g)+'명';$('guest-gone').textContent=`불참 ${fmt(gone)}명 제외`;
+  $('absent-hint').textContent=`안 내는 사람까지 포함한 평균 · 불참 ${fmt(gone)}명이면 약 ${money(gone*state.absentAvg)}`;
   HOSTS.forEach((side,i)=>{$('side-'+i).textContent=fmt(heads(side.list.map(h=>h.id)))+'명'});
   HOST.forEach(h=>{const el=$('h-'+h.id);if(document.activeElement!==el)el.value=state.host[h.id]});
-  $('parent-hint').textContent=`부모님 하객 ${fmt(heads(PARENTS))}명분은 약 ${money(heads(PARENTS)*state.avg)}`;
+  $('parent-hint').textContent=`부모님 하객 ${fmt(mine)}명분은 약 ${money(all?received()*mine/all:0)}`;
   for(const n of nodes){
     const v=sum(n.id),r=n.row;
     /* 비중은 돌려받는 보증금을 빼고, 실제로 쓰는 돈 기준으로 계산 */
     const spend=v-(n.leaves.some(x=>x.id==='deposit')?deposit:0),base=t-deposit;
     r.bar.style.width=(base?spend/base*100:0)+'%';r.pct.textContent=n.id==='deposit'?'제외':pct(spend,base);
-    if(n.kids)r.sum.textContent=fmt(v);else if(document.activeElement!==r.input)r.input.value=v.toLocaleString('ko-KR');
+    if(n.kids){r.sum.textContent=short(v);r.sum.nextElementSibling.textContent=money(v).slice(short(v).length)}else if(!r.inputs.includes(document.activeElement))showAmt(n);
     r.stars.forEach((b,i)=>{b.classList.toggle('on',i<state.star[n.id]);b.setAttribute('aria-pressed',String(i<state.star[n.id]))});
   }
-  byId.meal.row.detail.textContent=g?`보증인원 ${fmt(g)}명 · 1인 ${(state.amt.meal/g).toLocaleString('ko-KR',{maximumFractionDigits:1})}만원`:'하객 수를 입력하면 1인 금액이 나와요';
+  byId.meal.row.detail.textContent=g?`예상 참석 ${fmt(g)}명 · 1인 ${(state.amt.meal/g).toLocaleString('ko-KR',{maximumFractionDigits:1})}만원`:'하객 수를 입력하면 1인 금액이 나와요';
   byId.rent.row.detail.textContent=`첫 달치만 반영 · 2년이면 ${money(state.amt.rent*24)}`;
   save();
 }
@@ -236,7 +257,7 @@ function nameCell(n){
 }
 function rowHtml(n){
   const label=n.custom?'추가한 항목':n.name;
-  const row=`<tr class="lv${n.level}${n.kids?' parent':''}" data-id="${n.id}"><td>${nameCell(n)}</td><td><div class="share"><div class="minibar"><i></i></div><span class="pct"></span></div></td><td><div class="stars" role="group" aria-label="${label} 중요도">${[1,2,3].map(i=>`<button type="button" data-star="${i}" aria-label="${label} 중요도 별 ${i}개" title="별 ${i}개 (한 번 더 누르면 0개)">${STAR}</button>`).join('')}</div></td><td class="money">${n.kids?`<span class="sum"></span>`:`<input class="amt" type="text" inputmode="decimal" autocomplete="off" aria-label="${label} 예산 만원">`}</td></tr>`;
+  const row=`<tr class="lv${n.level}${n.kids?' parent':''}" data-id="${n.id}"><td>${nameCell(n)}</td><td><div class="share"><div class="minibar"><i></i></div><span class="pct"></span></div></td><td><div class="stars" role="group" aria-label="${label} 중요도">${[1,2,3].map(i=>`<button type="button" data-star="${i}" aria-label="${label} 중요도 별 ${i}개" title="별 ${i}개 (한 번 더 누르면 0개)">${STAR}</button>`).join('')}</div></td><td class="money">${n.kids?`<span class="sum"></span><span class="u">만원</span>`:n.eok?`<span class="eok"><label><input class="amt" type="text" inputmode="decimal" autocomplete="off" aria-label="${label} 억"><span class="u">억</span></label><label><input class="amt" type="text" inputmode="decimal" autocomplete="off" aria-label="${label} 나머지 만원"><span class="u">만원</span></label></span>`:`<input class="amt" type="text" inputmode="decimal" autocomplete="off" aria-label="${label} 예산 만원"><span class="u">만원</span>`}</td></tr>`;
   return n.kids?row+n.kids.map(rowHtml).join('')+`<tr class="add lv${n.level+1}" data-parent="${n.id}"><td colspan="4"><button type="button">+ ${n.name}에 ${n.level===1?'항목':'세부 항목'} 추가</button></td></tr>`:row;
 }
 function render(){
@@ -244,7 +265,7 @@ function render(){
   $('budget-rows').innerHTML=nodes.filter(n=>n.level===1).map(rowHtml).join('');
   $('budget-rows').querySelectorAll('tr[data-id]').forEach(tr=>{
     const n=byId[tr.dataset.id];
-    n.row={tr,btn:tr.querySelector('button.fold'),bar:tr.querySelector('.minibar i'),pct:tr.querySelector('.pct'),stars:[...tr.querySelectorAll('[data-star]')],sum:tr.querySelector('.sum'),input:tr.querySelector('.amt'),detail:tr.querySelector('.detail')};
+    n.row={tr,btn:tr.querySelector('button.fold'),bar:tr.querySelector('.minibar i'),pct:tr.querySelector('.pct'),stars:[...tr.querySelectorAll('[data-star]')],sum:tr.querySelector('.sum'),inputs:[...tr.querySelectorAll('.amt')],detail:tr.querySelector('.detail')};
     if(n.custom)tr.querySelector('.nm').value=n.name;
   });
   fold();update();
@@ -260,7 +281,7 @@ function removeItem(id){
   state.custom=state.custom.filter(x=>x.id!==id);delete state.amt[id];delete state.star[id];render();
 }
 function build(){
-  const tbody=$('budget-rows');
+  const tbody=$('budget-rows');let fresh=null;
   tbody.addEventListener('click',e=>{
     const tr=e.target.closest('tr');
     if(tr.classList.contains('add')){if(e.target.closest('button'))addItem(tr.dataset.parent);return}
@@ -270,21 +291,23 @@ function build(){
     if(e.target.closest('.stars')||!n.kids)return;
     open.has(n.id)?open.delete(n.id):open.add(n.id);fold();
   });
-  tbody.addEventListener('input',e=>{const n=byId[e.target.closest('tr').dataset.id];if(e.target.matches('.nm')){n.name=e.target.value;state.custom.find(c=>c.id===n.id).name=e.target.value;update();return}state.amt[n.id]=valid(e.target.value.replace(/[^0-9.]/g,''),0,n.max||MAX);update()});
+  tbody.addEventListener('input',e=>{const n=byId[e.target.closest('tr').dataset.id];if(e.target.matches('.nm')){n.name=e.target.value;state.custom.find(c=>c.id===n.id).name=e.target.value;update();return}state.amt[n.id]=readAmt(n);update()});
   /* 입력 중에는 숫자만, 입력이 끝나면 쉼표를 붙여 보여준다 */
-  tbody.addEventListener('focusin',e=>{if(e.target.matches('.amt')){e.target.value=state.amt[e.target.closest('tr').dataset.id];e.target.select()}});
-  tbody.addEventListener('focusout',e=>{if(e.target.matches('.amt'))e.target.value=state.amt[e.target.closest('tr').dataset.id].toLocaleString('ko-KR')});
+  tbody.addEventListener('focusin',e=>{if(e.target.matches('.amt')){e.target.value=e.target.value.replace(/,/g,'');e.target.select();fresh=e.target}});
+  tbody.addEventListener('mouseup',e=>{if(fresh&&e.target===fresh){e.preventDefault();fresh.select()}fresh=null});
+  tbody.addEventListener('focusout',e=>{if(e.target.matches('.amt'))showAmt(byId[e.target.closest('tr').dataset.id])});
   tbody.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('input'))e.target.blur()});
-  GIFT.forEach(([id,key])=>{$(id).addEventListener('input',e=>{state[key]=valid(e.target.value,0,key==='avg'?100:MAX);update()});$(id).addEventListener('change',e=>{e.target.value=state[key]})});
-  /* 입력을 시작한 시점의 비율을 기억해 두고, 한 글자씩 칠 때마다 그 비율로 다시 나눈다 */
-  QUICK.forEach(([id,key])=>{let base=null;$(id).addEventListener('focus',()=>{base={...state.amt}});$(id).addEventListener('input',e=>{spread(key,valid(e.target.value),base||state.amt);update()});$(id).addEventListener('change',e=>{e.target.value=sum(key)});$(id).addEventListener('blur',()=>{base=null})});
+  GIFT.forEach(([id,key])=>{$(id).addEventListener('input',e=>{state[key]=valid(e.target.value,0,LIMIT[key]||MAX);update()});$(id).addEventListener('change',e=>{e.target.value=state[key]})});
+  /* 요약 칸을 누르면 해당 내용으로 이동 */
+  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.go;if(byId[id]){open.add(id);fold();byId[id].row.tr.scrollIntoView({block:'center'})}else $(id).scrollIntoView()}));
   $('host-grid').innerHTML=HOSTS.map((g,i)=>`<div><div class="aside-head side-head"><span>${g.side}</span><span id="side-${i}"></span></div>${g.list.map(h=>`<div class="gift-control"><label for="h-${h.id}">${h.name}<small>${h.desc}</small></label><input id="h-${h.id}" type="number" inputmode="numeric" min="0" max="${MAX_GUESTS}" step="5"><span class="curr">명</span></div>`).join('')}</div>`).join('');
-  const guestInput=(el,apply,show)=>{let before=null;const snap=()=>({guests:guests(),meal:state.amt.meal,host:{...state.host}});
+  const guestInput=(el,apply,show,max=MAX_GUESTS)=>{let before=null;const snap=()=>({guests:guests(),meal:state.amt.meal,host:{...state.host}});
     el.addEventListener('focus',()=>{before=snap()});
-    el.addEventListener('input',()=>{before=before||snap();apply(Math.round(valid(el.value,0,MAX_GUESTS)),before);fitMeal(before);update()});
+    el.addEventListener('input',()=>{before=before||snap();apply(Math.round(valid(el.value,0,max)),before);fitMeal(before);update()});
     el.addEventListener('change',()=>{el.value=show()});el.addEventListener('blur',()=>{before=null})};
   HOST.forEach(h=>guestInput($('h-'+h.id),v=>{state.host[h.id]=v},()=>state.host[h.id]));
-  guestInput($('ctl-guests'),(v,before)=>spreadGuests(v,before.host),guests);
+  guestInput($('g-total'),(v,before)=>spreadGuests(v,before.host),invited);
+  guestInput($('g-rate'),v=>{state.rate=v},()=>state.rate,100);
   $('print').addEventListener('click',()=>window.print());
   $('reset').addEventListener('click',()=>{if(!confirm('수정한 예산과 중요도, 추가한 항목을 모두 지우고 기본 설정으로 돌아갈까요?'))return;state=defaults();render()});
 }
