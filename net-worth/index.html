@@ -125,7 +125,7 @@ ul.notes { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 
             <button type="button" data-g="0.06">6%</button>
             <button type="button" data-g="0.09">9%</button>
           </div>
-          <input type="range" id="gslider" min="0" max="12" step="0.5" value="6" aria-label="집값 상승률 직접 조정">
+          <input type="range" id="gslider" min="0" max="12" step="0.5" value="3" aria-label="집값 상승률 직접 조정">
           <span class="num" id="glabel">6.0%</span>
         </div>
         <div class="ctl"><span>자녀</span>
@@ -252,7 +252,7 @@ ul.notes { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 
       <li>반영: 취득세 3.3%, 중개보수, 1주택 양도세(12억 초과분, 장기보유특별공제), 재산세·종부세 근사치. 미반영: 생애최초 취득세 감면, 신생아 특례대출, 정부 육아 지원금, 월세 세액공제, 이사비·인테리어, 금리 변동, 2027년 DSR 소득 산정 변경, 2036년 말 집 매도 시 양도세.</li>
       <li>결혼비용: <span id="nWed" class="num"></span>을 그해 저축에서 한 번에 지출(세 전략 동일). 신혼집 비용은 주거 가정에 따로 들어 있습니다.</li>
       <li>자녀 시나리오: <span id="nChild"></span></li>
-      <li>GitHub 페이지에서 입력한 가정은 이 브라우저에만 저장됩니다. 다만 기본값은 2026년 12월 27일 입력값이라 링크로 들어온 사람에게도 보입니다.</li>
+      <li>GitHub 페이지에서 입력한 가정은 이 브라우저에만 저장됩니다. 다만 기본값은 2026년 12월 28일 입력값이라 링크로 들어온 사람에게도 보입니다.</li>
     </ul>
     </div>
   </details>
@@ -434,9 +434,9 @@ if (typeof module !== 'undefined') module.exports = { simulate, breakEven, netIn
 </script>
 <script>
 {
-  const BASE = { cash: 40000, hG1: 20000, hG2: 25000, wG1: 10000, wG2: 15000, living: 500, wedding: 4000, wYear: 2027, childCost: 150, leaveLoss: 4000, stockR: 0.15, depR: 0.03, rate: 0.05, jRate: 0.045, jeonse: 80000, jeonseLoan: 40000, jeonseGrowth: 0.04, bjDeposit: 35000, bjRent: 150, rentGrowth: 0.04 };
+  const BASE = { cash: 40000, hG1: 20000, hG2: 25000, wG1: 10000, wG2: 15000, living: 500, wedding: 4000, wYear: 2027, childCost: 150, leaveLoss: 4000, stockR: 0.10, depR: 0.03, rate: 0.05, jRate: 0.045, jeonse: 80000, jeonseLoan: 40000, jeonseGrowth: 0.04, bjDeposit: 30000, bjRent: 200, rentGrowth: 0.04 };
   const KEY = 'nw10-sim-v1';
-  const state = { g: 0.06, cy: 2, sh: 0.5, s: 1, a: Object.assign({}, BASE) };
+  const state = { g: 0.03, cy: 2, sh: 0.5, s: 1, a: Object.assign({}, BASE) };
   // 창을 닫거나 벗어날 때, 아직 보내지 않은 마지막 입력값을 바로 저장
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { clearTimeout(timer); pushRemote(); } });
   try {
